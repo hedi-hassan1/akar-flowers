@@ -1,0 +1,265 @@
+<!doctype html>
+<html lang="ckb" dir="rtl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#14080e" />
+  <title>Akar Flowers · ئاکار</title>
+  <link rel="icon" href="images/logo.jpg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Caveat:wght@500;700&family=Inter:wght@400;500;600&family=Vazirmatn:wght@400;500;700;800;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/store.css" />
+  <link rel="stylesheet" href="css/studio.css" />
+</head>
+<body>
+  <div class="progress" id="progress"></div>
+
+  <header class="topbar" id="topbar">
+    <a class="brand" href="#top">
+      <img src="images/logo.jpg" alt="" />
+      <span><b data-shop="name"></b><small>Akar Flowers</small></span>
+    </a>
+    <nav class="nav" id="nav">
+      <a href="#shop" data-t="nav_shop"></a>
+      <a href="#build" data-t="nav_build"></a>
+      <a href="#services" data-t="nav_services"></a>
+      <a href="#gallery" data-t="nav_gallery"></a>
+      <a href="#visit" data-t="nav_visit"></a>
+      <span class="nav-ind" id="navInd"></span>
+    </nav>
+    <div class="top-actions">
+      <button class="lang" id="langBtn" type="button">EN</button>
+      <button class="cart-btn" id="cartBtn" type="button" aria-label="Cart">
+        <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 8h14l-1.2 11.2a2 2 0 0 1-2 1.8H8.2a2 2 0 0 1-2-1.8L5 8Z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg>
+        <span class="badge" id="cartCount">0</span>
+      </button>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- ============ HERO ============ -->
+    <section class="hero">
+      <div class="blobs" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+      <div class="grain" aria-hidden="true"></div>
+      <div class="petals" id="petals" aria-hidden="true"></div>
+
+      <div class="hero-inner">
+        <div class="hero-text">
+          <span class="live"><i></i><span data-t="hero_open"></span></span>
+          <h1>
+            <span class="hl"><span data-t="hero_t1"></span></span>
+            <span class="hl"><span class="grad" data-t="hero_t2"></span></span>
+            <span class="hl"><span data-t="hero_t3"></span></span>
+          </h1>
+          <p class="lead" data-t="hero_sub"></p>
+          <div class="hero-cta">
+            <a class="btn primary shine magnetic" href="#shop"><span data-t="hero_cta"></span><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" class="arrow"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+            <a class="btn glass magnetic" href="#build"><span data-t="hero_cta2"></span> ✿</a>
+          </div>
+          <div class="stats">
+            <div><b data-count="2700">0</b><b>+</b><small data-t="stat_followers"></small></div>
+            <div><b data-count="11">0</b><b>+</b><small data-t="stat_designs"></small></div>
+            <div><b>⚡</b><small data-t="stat_sameday"></small></div>
+          </div>
+        </div>
+
+        <div class="hero-art" id="heroArt">
+          <div class="ring" aria-hidden="true"></div>
+          <figure class="ph a"><img src="images/p06.jpg" alt="" /></figure>
+          <figure class="ph b"><img src="images/p03.jpg" alt="" /></figure>
+          <figure class="ph c"><img src="images/p09.jpg" alt="" /></figure>
+          <div class="chip-float f1"><span>💐</span><b data-t="float_custom"></b></div>
+          <div class="chip-float f2"><span>🚚</span><b data-t="float_delivery"></b></div>
+        </div>
+      </div>
+      <a class="scroll-hint" href="#shop" aria-label="Scroll"><span></span></a>
+    </section>
+
+    <!-- ============ MARQUEE ============ -->
+    <div class="marquee" aria-hidden="true"><div class="track" id="marquee"></div></div>
+
+    <!-- ============ SHOP ============ -->
+    <section id="shop" class="section">
+      <div class="section-head reveal">
+        <span class="eyebrow" data-t="eyebrow_shop"></span>
+        <h2 data-t="shop_title"></h2>
+        <p data-t="shop_sub"></p>
+      </div>
+      <div class="chips reveal" id="catChips"></div>
+      <div class="grid" id="productGrid"></div>
+    </section>
+
+    <!-- ============ ORDER FROM A PHOTO ============ -->
+    <section id="build" class="section builder-section">
+      <div class="section-head reveal">
+        <span class="eyebrow" data-t="eyebrow_build"></span>
+        <h2 data-t="build_title"></h2>
+        <p data-t="build_sub"></p>
+      </div>
+      <div class="studio">
+        <!-- live summary -->
+        <div class="stage-card reveal">
+          <div class="os-photo" id="osPhoto">
+            <img id="osImg" alt="" />
+            <div class="os-own" id="osOwn" hidden>
+              <span class="os-own-ic" aria-hidden="true">✉</span>
+              <b data-t="os_own_title"></b>
+              <small data-t="os_own_sub"></small>
+            </div>
+            <span class="os-tag" id="osTag"></span>
+          </div>
+          <div class="os-lines" id="osLines"></div>
+          <div class="preview-sum">
+            <div class="price-row"><span data-t="os_total"></span><strong id="bqPrice">0</strong></div>
+            <small id="bqStems"></small>
+            <button class="btn primary shine wide" id="bqAdd" type="button"><span data-t="os_add"></span><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" class="arrow"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+          </div>
+        </div>
+
+        <!-- step panel -->
+        <div class="panel reveal">
+          <div class="step-tabs three" id="stepTabs">
+            <button data-step="0"><i>01</i><span data-t="os_st_look"></span></button>
+            <button data-step="1"><i>02</i><span data-t="os_st_budget"></span></button>
+            <button data-step="2"><i>03</i><span data-t="os_st_card"></span></button>
+            <span class="tab-ind" id="tabInd"></span>
+          </div>
+          <div class="step-progress"><span id="stepBar"></span></div>
+
+          <div class="panes" id="panes">
+            <div class="pane" data-pane="0">
+              <h3 class="pane-title" data-t="os_look_title"></h3>
+              <div class="chips look-chips" id="osCats"></div>
+              <div class="look-grid" id="lookGrid"></div>
+              <button class="btn ghost-light wide" id="lookMore" type="button"></button>
+            </div>
+            <div class="pane" data-pane="1">
+              <h3 class="pane-title" data-t="os_budget_title"></h3>
+              <div class="budgets" id="budgetList"></div>
+              <div class="budget-slide">
+                <input type="range" id="budgetRange" min="15000" max="400000" step="5000" value="50000" aria-label="Budget" />
+                <output class="bs-val" id="budgetVal"></output>
+              </div>
+              <p class="pane-note" data-t="os_budget_note"></p>
+            </div>
+            <div class="pane" data-pane="2">
+              <h3 class="pane-title" data-t="card_label"></h3>
+              <div class="card-edit">
+                <div class="paper-card"><span class="pc-to">♡</span><textarea id="bqCard" rows="4" maxlength="200" data-ph="card_ph"></textarea><span class="pc-from">Akar Flowers</span></div>
+              </div>
+              <h3 class="pane-title" data-t="step_note"></h3>
+              <textarea id="bqNote" class="note" rows="2" data-ph="os_note_ph"></textarea>
+            </div>
+          </div>
+
+          <div class="pane-nav">
+            <button class="btn ghost-light" id="stepBack" type="button"><span data-t="back"></span></button>
+            <button class="btn light" id="stepNext" type="button"><span data-t="next"></span> →</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- mobile dock -->
+      <div class="dock" id="dock"><div><small data-t="os_total"></small><b id="dockPrice">0</b></div><button class="btn primary" id="dockAdd" type="button" data-t="add_short"></button></div>
+    </section>
+
+    <!-- ============ SERVICES (bento) ============ -->
+    <section id="services" class="section">
+      <div class="section-head reveal">
+        <span class="eyebrow" data-t="eyebrow_services"></span>
+        <h2 data-t="services_title"></h2>
+        <p data-t="services_sub"></p>
+      </div>
+      <div class="bento">
+        <article class="svc big reveal tilt">
+          <img src="images/ig/a081.jpg" alt="" />
+          <div class="svc-body"><span class="tagline">01</span><h3 data-t="svc_car"></h3><p data-t="svc_car_d"></p><button class="btn light" data-book="car" data-t="request_quote"></button></div>
+        </article>
+        <article class="svc reveal tilt">
+          <img src="images/ig/a071.jpg" alt="" />
+          <div class="svc-body"><span class="tagline">02</span><h3 data-t="svc_wedding"></h3><p data-t="svc_wedding_d"></p><button class="btn light" data-book="wedding" data-t="request_quote"></button></div>
+        </article>
+        <article class="svc reveal tilt">
+          <img src="images/ig/a021.jpg" alt="" />
+          <div class="svc-body"><span class="tagline">03</span><h3 data-t="svc_event"></h3><p data-t="svc_event_d"></p><button class="btn light" data-book="event" data-t="request_quote"></button></div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ============ GALLERY (all Instagram photos) ============ -->
+    <section id="gallery" class="gallery">
+      <div class="gal-row"><div class="gal-track" id="galTrack"></div></div>
+      <div class="section wrap-gal">
+        <div class="section-head reveal center">
+          <span class="eyebrow">@akar_flowers</span>
+          <h2 data-t="gal_title"></h2>
+          <p data-t="gal_sub"></p>
+        </div>
+        <div class="chips center-chips reveal" id="galChips"></div>
+        <div class="masonry" id="galGrid"></div>
+        <div class="center gal-actions">
+          <button class="btn ghost" id="galMore" type="button"></button>
+          <a class="btn dark magnetic" id="igBtn" target="_blank" rel="noopener" data-t="ig_follow"></a>
+        </div>
+      </div>
+    </section>
+    <!-- ============ LOCATION ============ -->
+    <section id="visit" class="section">
+      <div class="visit reveal">
+        <div class="map-wrap">
+          <iframe id="mapFrame" title="Map" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+        </div>
+        <div class="visit-info">
+          <span class="eyebrow" data-t="loc_eyebrow"></span>
+          <h2 data-t="loc_title"></h2>
+          <p class="visit-addr"><span class="ic">📍</span><span data-shop="address"></span></p>
+          <p class="visit-addr"><span class="ic">📞</span><a data-shop="phone" dir="ltr"></a></p>
+          <div class="visit-btns">
+            <a class="btn primary shine" id="dirBtn" target="_blank" rel="noopener"><span data-t="directions"></span> ↗</a>
+            <a class="btn ghost" id="callBtn" data-t="call"></a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="foot-grid">
+      <div class="foot-brand"><img src="images/logo.jpg" alt="" class="flogo" /><b data-shop="name"></b></div>
+      <div><h4 data-t="footer_visit"></h4><p data-shop="address"></p><p><a data-shop="phone" dir="ltr"></a></p></div>
+      <div><h4 data-t="footer_follow"></h4><p><a id="igLink" target="_blank" rel="noopener">Instagram</a> · <a id="waLink" target="_blank" rel="noopener">WhatsApp</a></p>
+        </div>
+    </div>
+    <div class="wordmark" aria-hidden="true">AKAR<span>✿</span>FLOWERS</div>
+  </footer>
+
+  <!-- floating WhatsApp -->
+  <a class="fab" id="fab" target="_blank" rel="noopener" aria-label="WhatsApp">
+    <svg viewBox="0 0 24 24" width="26" height="26" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 0 0 1.8-1.2 2.2 2.2 0 0 0 .1-1.3c0-.1-.2-.2-.5-.3Z"/></svg>
+  </a>
+
+  <!-- cart drawer -->
+  <div class="scrim" id="scrim"></div>
+  <aside class="drawer" id="drawer" aria-hidden="true">
+    <div class="drawer-head"><h3 data-t="cart"></h3><button class="x" data-close>&times;</button></div>
+    <div class="drawer-body" id="cartBody"></div>
+    <div class="drawer-foot" id="cartFoot"></div>
+  </aside>
+
+  <div class="lightbox" id="lightbox" aria-hidden="true" role="dialog" aria-modal="true">
+    <button class="lb-x" id="lbClose" type="button" aria-label="Close">✕</button>
+    <button class="lb-nav prev" id="lbPrev" type="button" aria-label="Previous">‹</button>
+    <figure class="lb-stage"><img id="lbImg" alt="" /><figcaption><span id="lbCount"></span><span class="lb-btns"><a class="btn primary" id="lbAsk" target="_blank" rel="noopener"></a><a class="btn ghost-light" id="lbIg" target="_blank" rel="noopener"></a></span></figcaption></figure>
+    <button class="lb-nav next" id="lbNext" type="button" aria-label="Next">›</button>
+  </div>
+  <div class="modal" id="modal" aria-hidden="true"><div class="modal-card" id="modalCard"></div></div>
+  <div class="toast" id="toast"></div>
+
+  <script>window.AKAR_STATIC = true;</script>
+  <script src="js/gallery-data.js"></script>
+  <script src="js/i18n.js"></script>
+  <script src="js/store.js"></script>
+  <script src="js/motion.js"></script>
+</body>
+</html>
